@@ -1,0 +1,20 @@
+[
+  {
+    "Username": "admin",
+    "Password": "eZeBAI94Gv07jVsYEdTN+w==",
+    "Salt": "7muMgRnbZnuuzY3j6Fc6/w==",
+    "Role": "管理员"
+  },
+  {
+    "Username": "user",
+    "Password": "XbQ1yGANUDwnVdgQmGICfA==",
+    "Salt": "N+dtIbPF6vimorNcGJW8Jg==",
+    "Role": "普通用户"
+  },
+  {
+    "Username": "1",
+    "Password": "veA4mnFSe/5OVLN22FRFag==",
+    "Salt": "H8XjH4L1lUc96JkiVoTvnw==",
+    "Role": "管理员"
+  }
+]

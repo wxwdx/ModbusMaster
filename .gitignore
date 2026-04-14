@@ -1,0 +1,27 @@
+# Visual Studio 相关
+.vs/
+*.user
+*.suo
+*.cachefile
+*.userosscache
+*.sln.docstates
+
+# 编译输出
+bin/
+obj/
+
+# NuGet 包
+packages/
+*.nupkg
+
+# 日志文件
+*.log
+
+# 系统文件
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# 本地配置（敏感信息）
+App.config.local
+*.local.config

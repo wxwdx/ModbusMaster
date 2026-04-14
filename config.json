@@ -1,0 +1,8 @@
+{
+  "RefreshInterval": 2000,
+  "SystemName": "测试系统",
+  "AlarmThreshold": 100000,
+  "AutoSaveInterval": 10,
+  "EnableAutoRefresh": false,
+  "ConnectionString": "Server=localhost;Database=ModbusMaster;Trusted_Connection=True;TrustServerCertificate=True;"
+}
